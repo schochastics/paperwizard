@@ -2,7 +2,7 @@
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
     "axios": "^1.18.0",
-    "jsdom": "^25.0.1",
+    "jsdom": "^31.3.0",
     "linkedom": "^0.18.5",
     "puppeteer": "^25.18.1"
   }
